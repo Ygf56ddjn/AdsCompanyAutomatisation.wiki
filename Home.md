@@ -1,1 +1,1 @@
-Welcome to the AdsCompanyAutomatisation wiki!
+Всех приветствую !
